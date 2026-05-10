@@ -1,0 +1,493 @@
+/* ===========================
+   AGRODEV — style.css
+   =========================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0f0f0f;
+  color: #e0e0e0;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: #3ecf5a;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ===========================
+   NAVBAR
+   =========================== */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background-color: #0f0f0f;
+  border-bottom: 1px solid #222;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar a {
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.navbar a:hover {
+  color: #3ecf5a;
+  text-decoration: none;
+}
+
+/* ===========================
+   HERO
+   =========================== */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 6rem 2rem 3rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.subtitulo {
+  color: #aaa;
+  margin-bottom: 0.5rem;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.hero h1 span {
+  color: #3ecf5a;
+}
+
+.descricao {
+  color: #aaa;
+  max-width: 420px;
+  margin-bottom: 1.75rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.6rem;
+  background-color: #3ecf5a;
+  color: #0f0f0f;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #2db347;
+  text-decoration: none;
+}
+
+/* Avatar */
+.avatar {
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  background-color: #1a1a1a;
+  border: 2px solid #2a2a2a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-shrink: 0;
+  animation: flutuar 3s ease-in-out infinite;
+}
+
+.avatar span {
+  font-size: 4rem;
+}
+
+.avatar p {
+  font-size: 0.75rem;
+  color: #3ecf5a;
+  margin-top: 0.3rem;
+}
+
+@keyframes flutuar {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+/* ===========================
+   SEÇÕES
+   =========================== */
+
+.secao {
+  padding: 5rem 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.secao-escura {
+  background-color: #141414;
+  max-width: 100%;
+  padding: 5rem 0;
+}
+
+.secao-escura > * {
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+.label {
+  font-size: 0.8rem;
+  color: #3ecf5a;
+  font-family: monospace;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.4rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+h3 {
+  font-size: 1rem;
+  color: #aaa;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+/* ===========================
+   SOBRE
+   =========================== */
+
+.sobre-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.sobre-grid p {
+  color: #bbb;
+  margin-bottom: 1rem;
+}
+
+.sobre-grid strong {
+  color: #e0e0e0;
+}
+
+.numeros {
+  display: flex;
+  gap: 2rem;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #222;
+}
+
+.num {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #3ecf5a;
+}
+
+.numeros span:last-child {
+  font-size: 0.75rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* Skills */
+.skills {
+  background-color: #1a1a1a;
+  border: 1px solid #222;
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+
+.skill {
+  margin-bottom: 0.9rem;
+}
+
+.skill-topo {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #bbb;
+  margin-bottom: 0.3rem;
+}
+
+.barra {
+  height: 6px;
+  background-color: #2a2a2a;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.barra div {
+  height: 100%;
+  background-color: #3ecf5a;
+  border-radius: 3px;
+}
+
+.barra-agro {
+  background-color: #27a344 !important;
+}
+
+/* ===========================
+   CV
+   =========================== */
+
+.cv-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+}
+
+.card {
+  background-color: #1a1a1a;
+  border-left: 3px solid #3ecf5a;
+  border-radius: 6px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.ano {
+  font-size: 0.75rem;
+  color: #3ecf5a;
+  font-family: monospace;
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.card h4 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.card p {
+  font-size: 0.83rem;
+  color: #888;
+}
+
+/* ===========================
+   PROJETOS
+   =========================== */
+
+.projetos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem;
+}
+
+.projeto {
+  background-color: #1a1a1a;
+  border: 1px solid #222;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: border-color 0.3s, transform 0.3s;
+}
+
+.projeto:hover {
+  border-color: #3ecf5a;
+  transform: translateY(-4px);
+}
+
+.projeto-topo {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+}
+
+.web  { background-color: #0d1f14; }
+.agro { background-color: #0d1a0d; }
+.bd   { background-color: #0d0d1a; }
+
+.projeto-corpo {
+  padding: 1rem 1.2rem;
+}
+
+.projeto-corpo h4 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.projeto-corpo p {
+  font-size: 0.82rem;
+  color: #888;
+  margin-bottom: 0.75rem;
+}
+
+/* ===========================
+   CONTATO
+   =========================== */
+
+.contato-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.contato-info p {
+  margin-bottom: 0.8rem;
+  font-size: 0.9rem;
+  color: #bbb;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+form input,
+form textarea {
+  padding: 0.75rem 1rem;
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  color: #e0e0e0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.9rem;
+  outline: none;
+  resize: vertical;
+  transition: border-color 0.2s;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #3ecf5a;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+  color: #555;
+}
+
+.sucesso {
+  display: none;
+  color: #3ecf5a;
+  font-size: 0.88rem;
+  text-align: center;
+  padding: 0.5rem;
+}
+
+/* ===========================
+   RODAPÉ
+   =========================== */
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #141414;
+  border-top: 1px solid #222;
+  font-size: 0.82rem;
+  color: #555;
+}
+
+/* ===========================
+   RESPONSIVO — 992px
+   =========================== */
+
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 6rem;
+  }
+
+  .descricao {
+    max-width: 100%;
+  }
+
+  .sobre-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cv-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contato-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===========================
+   RESPONSIVO — 576px
+   =========================== */
+
+@media (max-width: 576px) {
+  .navbar {
+    padding: 0.8rem 1rem;
+  }
+
+  .navbar ul {
+    gap: 1rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .avatar {
+    width: 180px;
+    height: 180px;
+  }
+
+  .avatar span {
+    font-size: 3rem;
+  }
+
+  .projetos-grid {
+    grid-template-columns: 1fr;
+  }
+}
